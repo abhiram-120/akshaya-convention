@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: Fraunces, serif;
+    --font-body: Lora, serif;
+    --font-mono: GeistMono, monospace;
+    --radius: 0.625rem;
+
+    --background: 0.12 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.15 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.18 0 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.72 0.12 55;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.95 0 0;
+    --secondary-foreground: 0.12 0 0;
+    --muted: 0.25 0 0;
+    --muted-foreground: 0.68 0 0;
+
+    --accent: 0.82 0.08 65;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.22 0 0;
+    --input: 0.22 0 0;
+    --ring: 0.72 0.12 55;
+
+    --chart-1: 0.72 0.12 55;
+    --chart-2: 0.82 0.08 65;
+    --chart-3: 0.65 0.1 50;
+    --chart-4: 0.55 0.15 40;
+    --chart-5: 0.45 0.1 30;
+
+    --sidebar: 0.98 0 0;
+    --sidebar-foreground: 0.15 0 0;
+    --sidebar-primary: 0.35 0 0;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.95 0 0;
+    --sidebar-accent-foreground: 0.25 0 0;
+    --sidebar-border: 0.9 0 0;
+    --sidebar-ring: 0.35 0 0;
+  }
+
+  .dark {
+    --background: 0.12 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.15 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.18 0 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.72 0.12 55;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.95 0 0;
+    --secondary-foreground: 0.12 0 0;
+    --muted: 0.25 0 0;
+    --muted-foreground: 0.68 0 0;
+
+    --accent: 0.82 0.08 65;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.22 0 0;
+    --input: 0.22 0 0;
+    --ring: 0.72 0.12 55;
+
+    --chart-1: 0.72 0.12 55;
+    --chart-2: 0.82 0.08 65;
+    --chart-3: 0.65 0.1 50;
+    --chart-4: 0.55 0.15 40;
+    --chart-5: 0.45 0.1 30;
+
+    --sidebar: 0.15 0 0;
+    --sidebar-foreground: 0.95 0 0;
+    --sidebar-primary: 0.72 0.12 55;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.82 0.08 65;
+    --sidebar-accent-foreground: 0.12 0 0;
+    --sidebar-border: 0.22 0 0;
+    --sidebar-ring: 0.72 0.12 55;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  html {
+    @apply dark;
+  }
+}
+
+@layer utilities {
+  /* Luxury venue shadows */
+  .shadow-luxury-sm {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+  .shadow-luxury-md {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+  .shadow-luxury-lg {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+  }
+
+  /* Smooth transitions */
+  .transition-elegant {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .transition-quick {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Text styling for premium feel */
+  .text-elegant {
+    letter-spacing: 0.02em;
+    font-weight: 500;
+  }
+
+  /* Refined divider */
+  .divider-gold {
+    border-top: 1px solid oklch(var(--primary));
+  }
+
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}

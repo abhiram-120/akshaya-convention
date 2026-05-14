@@ -1,0 +1,36 @@
+// Version: 1.0.0
+type Enquiry__582474784 =
+  {
+    createdAt : Int;
+    email : Text;
+    eventDate : Text;
+    id : Nat;
+    message : Text;
+    name : Text;
+    phone : Text;
+    venueChoice : VenueChoice__113739062
+  };
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type VenueChoice__113739062 = {#AkshayaConvention; #AkshayaGrand};
+actor {
+  stable enquiries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Enquiry__582474784]];
+      var elementIndex : Nat__490723111
+    };
+  stable enquiryCounter : {var next : Nat};
+  stable enquiryState :
+    {
+      counter : {var next : Nat};
+      enquiries : List__415060402<Enquiry__582474784>
+    }
+};

@@ -1,0 +1,27 @@
+{
+  "overview": "A mobile-first landing page for Akshaya Convention Center showcasing two venues — Akshaya Convention and Akshaya Grand — with media galleries, amenities, WhatsApp booking, Google Maps integration, and a contact enquiry form.",
+  "features": [
+    "Splash screen with brand intro",
+    "Dual-venue hero with Akshaya Convention & Akshaya Grand",
+    "Image and video galleries per venue",
+    "Google Maps 360-degree view link",
+    "Amenities showcase (Parking, AC, Dining, Generator, Rooms)",
+    "WhatsApp Book Now button",
+    "Mobile call button",
+    "Google Maps embed",
+    "Contact enquiry form",
+    "Social media links (Instagram, Facebook)",
+    "SEO optimization with meta tags and structured data",
+    "Mobile-first responsive design"
+  ],
+  "category": "showcase",
+  "tags": [
+    "convention-center",
+    "landing-page",
+    "mobile-first",
+    "event-venue",
+    "booking",
+    "gallery"
+  ],
+  "last_updated": "2026-05-14T08:29:42.221Z"
+}

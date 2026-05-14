@@ -1,0 +1,35 @@
+type VenueChoice = 
+ variant {
+   AkshayaConvention;
+   AkshayaGrand;
+ };
+type SubmitResult = 
+ variant {
+   err: text;
+   ok: nat;
+ };
+type EnquiryInput = 
+ record {
+   email: text;
+   eventDate: text;
+   message: text;
+   name: text;
+   phone: text;
+   venueChoice: VenueChoice;
+ };
+type Enquiry = 
+ record {
+   createdAt: int;
+   email: text;
+   eventDate: text;
+   id: nat;
+   message: text;
+   name: text;
+   phone: text;
+   venueChoice: VenueChoice;
+ };
+service : {
+  getAllEnquiries: () -> (vec Enquiry) query;
+  getEnquiryById: (id: nat) -> (opt Enquiry) query;
+  submitEnquiry: (input: EnquiryInput) -> (SubmitResult);
+}
